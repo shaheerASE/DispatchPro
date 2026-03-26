@@ -4,6 +4,7 @@ import CallingHoursForm from '../components/settings/CallingHoursForm';
 import AgentScriptEditor from '../components/settings/AgentScriptEditor';
 import CostCalculator from '../components/settings/CostCalculator';
 import TeamManagement from '../components/settings/TeamManagement';
+import SeedDatabasePanel from '../components/settings/SeedDatabasePanel';
 
 const TABS = [
   { key: 'dnc', label: 'DNC Manager' },
@@ -11,6 +12,7 @@ const TABS = [
   { key: 'script', label: 'AI Agent Script' },
   { key: 'cost', label: 'Cost Calculator' },
   { key: 'team', label: 'Team Management' },
+  { key: 'seed', label: 'Dev Tools' },
 ];
 
 const TAB_COMPONENTS = {
@@ -19,6 +21,7 @@ const TAB_COMPONENTS = {
   script: AgentScriptEditor,
   cost: CostCalculator,
   team: TeamManagement,
+  seed: SeedDatabasePanel,
 };
 
 export default function SettingsPage() {
