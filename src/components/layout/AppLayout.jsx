@@ -1,6 +1,7 @@
 import { Outlet } from 'react-router-dom';
 import Sidebar from './Sidebar';
 import TopBar from './TopBar';
+import VapiCallWidget from '../vapi/VapiCallWidget';
 import { useAppStore } from '../../lib/store';
 import { useRealtimeSubscription } from '../../hooks/useRealtimeSubscription';
 import { cn } from '../../lib/utils';
@@ -23,6 +24,7 @@ export default function AppLayout() {
           <Outlet />
         </main>
       </div>
+      <VapiCallWidget />
     </div>
   );
 }
